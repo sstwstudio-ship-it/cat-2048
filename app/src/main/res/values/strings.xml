@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">貓咪 2048</string>
+    <string name="score_label">分數</string>
+    <string name="best_label">最高</string>
+    <string name="undo">復原</string>
+    <string name="restart">重來</string>
+    <string name="encyclopedia">圖鑑</string>
+    <string name="cd_mute">關閉音效</string>
+    <string name="cd_unmute">開啟音效</string>
+    <string name="cd_encyclopedia">開啟貓咪圖鑑</string>
+    <string name="cd_back">返回遊戲</string>
+    <string name="back">返回</string>
+    <string name="restart_title">要重新開始嗎？</string>
+    <string name="restart_body">這一局的進度會被清掉。</string>
+    <string name="cancel">取消</string>
+    <string name="win_title">招財貓王出現了！</string>
+    <string name="win_body">你合成出 2048 了！\n目前分數 %1$d\n要繼續挑戰，還是重新開始？</string>
+    <string name="continue_game">繼續挑戰</string>
+    <string name="new_game">重新開始</string>
+    <string name="game_over_title">遊戲結束</string>
+    <string name="game_over_body">本局分數 %1$d\n最高分數 %2$d\n最高貓咪 %3$s</string>
+    <string name="play_again">再玩一次</string>
+    <string name="encyclopedia_title">貓咪圖鑑</string>
+    <string name="encyclopedia_progress">已收集 %1$d / %2$d</string>
+    <string name="locked_name">\?\?\?</string>
+    <string name="locked_cd">尚未解鎖</string>
+    <string name="hint">往任意方向滑動，把相同的貓咪合併起來</string>
+    <string name="tile_cd">%1$d %2$s</string>
+    <string name="highest_cat_named">%1$s（%2$d）</string>
+</resources>
